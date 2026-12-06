@@ -40,6 +40,7 @@ function App() {
   const [contactMode, setContactMode] = useState('whatsapp');
   const [formSent, setFormSent] = useState(false);
   const active = highlights[activeHighlight];
+  const assetBase = './';
 
   const scrollToQuote = (mode = 'whatsapp') => {
     setContactMode(mode);
@@ -71,7 +72,7 @@ function App() {
           <div className="hero-grid" /><div className="hero-orbit orbit-one" /><div className="hero-orbit orbit-two" />
           <div className="hero-content page-width">
             <div className="hero-copy"><div className="eyebrow"><span className="eyebrow-line" /><span>Panel beating · refinishing · restoration</span></div><h1>Bodywork,<br /><em>finished</em><br />like it matters.</h1><p className="hero-intro">Accident repairs and premium refinishing for drivers who want the repair to feel invisible — and the result to feel unmistakably right.</p><div className="hero-actions"><button className="button button-gold" onClick={() => scrollToQuote('whatsapp')}>Start your quote <ArrowUpRight size={17} /></button><a className="text-link" href="#services">Explore our work <ArrowDownRight size={17} /></a></div><div className="hero-trust"><div className="avatar-stack"><span>U</span><span>P</span><span>B</span></div><span>Careful hands.<br /><strong>Clear communication.</strong></span></div></div>
-            <div className="hero-art" aria-label="Ushe Panel Beaters logo"><div className="logo-frame"><div className="logo-glow" /><img src="/ushe-logo.png" alt="Ushe Panel Beaters" /><div className="frame-corner corner-tl" /><div className="frame-corner corner-br" /></div><div className="hero-art-note"><span>01</span><span>Precision<br />starts here.</span></div></div>
+            <div className="hero-art" aria-label="Ushe Panel Beaters logo"><div className="logo-frame"><div className="logo-glow" /><img src={`${assetBase}ushe-logo.png`} alt="Ushe Panel Beaters" /><div className="frame-corner corner-tl" /><div className="frame-corner corner-br" /></div><div className="hero-art-note"><span>01</span><span>Precision<br />starts here.</span></div></div>
           </div>
           <div className="hero-footer page-width"><div className="scroll-cue"><span className="scroll-wheel" /> Scroll to inspect</div><div className="hero-side-note">Refinish / Repair / Restore</div></div>
         </section>
