@@ -16,10 +16,12 @@ import {
 } from 'lucide-react';
 
 const services = [
-  { number: '01', icon: CarFront, title: 'Panel beating', copy: 'Straighten, restore and align body panels until the lines read factory-sharp again.', tag: 'Structural precision' },
-  { number: '02', icon: ShieldCheck, title: 'Accident repairs', copy: 'A calm, considered repair journey from first assessment through to the final handover.', tag: 'Insurance-ready care' },
-  { number: '03', icon: SprayCan, title: 'Spray painting', copy: 'Colour-matched refinishing with a deep, even finish that holds up under close inspection.', tag: 'Colour match finish' },
-  { number: '04', icon: Wrench, title: 'Dents & restoration', copy: 'From stubborn dents to tired surfaces, we restore the details people notice first.', tag: 'Detail-led finish' },
+  { number: '01', icon: SprayCan, title: 'Spray painting', copy: 'Professional spray painting with careful preparation, colour matching and a clean final finish.', tag: 'Colour match finish' },
+  { number: '02', icon: CarFront, title: 'Panel beating', copy: 'Expert panel beating to straighten, restore and align body panels until the lines read right again.', tag: 'Structural precision' },
+  { number: '03', icon: Sparkles, title: 'Glazing & polishing', copy: 'Bring clarity and depth back to tired surfaces with glazing, polishing and final-detail care.', tag: 'Finish restoration' },
+  { number: '04', icon: Wrench, title: 'Headlamp replacement', copy: 'Replace damaged or tired lamps and complete the front-end details your vehicle needs.', tag: 'Road-ready detail' },
+  { number: '05', icon: ShieldCheck, title: 'Lights & touch-ups', copy: 'Small refinements that make a visible difference, from light glazing to precision touch-ups.', tag: 'Detail-led repair' },
+  { number: '06', icon: SprayCan, title: 'Resprays & dents', copy: 'Resprays, scratch repair and dent removal for a cleaner, more confident return to the road.', tag: 'Complete refresh' },
 ];
 
 const highlights = [
