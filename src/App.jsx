@@ -30,6 +30,27 @@ const highlights = [
   { id: 'handover', eyebrow: '03 / Finished handover', title: 'Ready for the road again.', copy: 'A final quality walk, a clean handover and the confidence that it was done properly.', className: 'highlight-steel', metric: '03', image: 'work/finished-handover.jpg' },
 ];
 
+const galleryImages = [
+  ['IMG-20261206-WA0030.jpg', 'Vehicle repair workshop'],
+  ['IMG-20261206-WA0034.jpg', 'Panel repair in progress'],
+  ['IMG-20261206-WA0035.jpg', 'Vehicle exterior inspection'],
+  ['IMG-20261206-WA0036.jpg', 'Preparation inside the workshop'],
+  ['IMG-20261206-WA0045.jpg', 'Workshop vehicle preparation'],
+  ['IMG-20261206-WA0046.jpg', 'Paint preparation detail'],
+  ['IMG-20261206-WA0049.jpg', 'Bodywork in progress'],
+  ['IMG-20261206-WA0062.jpg', 'Front-end repair stage'],
+  ['IMG-20261206-WA0063.jpg', 'Masked vehicle preparation'],
+  ['IMG-20261206-WA0065.jpg', 'Blue vehicle repair'],
+  ['IMG-20261206-WA0066.jpg', 'Rear bodywork stage'],
+  ['IMG-20261206-WA0068.jpg', 'Accident damage assessment'],
+  ['IMG-20261206-WA0070.jpg', 'Vehicle restoration work'],
+  ['IMG-20261206-WA0071.jpg', 'Side panel repair'],
+  ['IMG-20261206-WA0074.jpg', 'Finished vehicle handover'],
+  ['IMG-20261206-WA0078.jpg', 'Workshop vehicle detail'],
+  ['IMG-20261206-WA0079.jpg', 'Rear repair stage'],
+  ['IMG-20261206-WA0080.jpg', 'Refinishing inspection'],
+];
+
 const contactModes = [
   { id: 'call', label: 'Phone', icon: Phone, note: 'Talk through the damage' },
   { id: 'whatsapp', label: 'WhatsApp', icon: MessageCircle, note: 'Send photos quickly' },
@@ -86,6 +107,8 @@ function App() {
         <section className="services-section" id="services"><div className="page-width"><div className="section-heading-row"><div><div className="section-kicker light">What we do <span>—</span> 002</div><h2>Repair, refined.</h2></div><p>From first impact to final polish, our work is built around bringing your vehicle back to its best shape.</p></div><div className="services-grid">{services.map(({ number, icon: Icon, title, copy, tag }) => <article className="service-card" key={title}><div className="service-top"><span>{number}</span><Icon size={22} strokeWidth={1.4} /></div><div className="service-bottom"><h3>{title}</h3><p>{copy}</p><span className="service-tag">{tag}</span></div><ArrowUpRight className="service-arrow" size={21} /></article>)}</div></div></section>
 
         <section className="proof-section page-width" id="proof"><div className="section-kicker">Work highlights <span>—</span> 003</div><div className="proof-heading"><h2>Proof lives<br /><span>in the finish.</span></h2><p>Real vehicles, real workshop stages. See the work for yourself.</p></div><div className="highlight-tabs" role="tablist" aria-label="Work highlight selector">{highlights.map((item, index) => <button key={item.id} className={index === activeHighlight ? 'active' : ''} onClick={() => setActiveHighlight(index)}>{item.eyebrow}</button>)}</div><div className={`highlight-card ${active.className}`}><div className="highlight-visual"><img className="highlight-photo" src={`${assetBase}${active.image}`} alt={active.eyebrow} /><div className="visual-overlay" /><div className="visual-label">USHE / {active.metric}</div></div><div className="highlight-copy"><div className="highlight-number">{active.metric} <span>/ 03</span></div><div><div className="eyebrow small"><span className="eyebrow-line" /> {active.eyebrow}</div><h3>{active.title}</h3><p>{active.copy}</p><button className="inline-arrow" onClick={() => scrollToQuote('whatsapp')}>Talk through your repair <ArrowUpRight size={16} /></button></div></div></div></section>
+
+        <section className="gallery-section page-width" id="gallery"><div className="section-kicker">Full workshop gallery <span>—</span> 004</div><div className="gallery-heading"><h2>Every job<br /><span>has a story.</span></h2><p>All the work-in-progress and vehicle photos from the workshop, captured as the repairs take shape.</p></div><div className="gallery-grid">{galleryImages.map(([file, alt], index) => <figure className={`gallery-item gallery-item-${(index % 6) + 1}`} key={file}><img loading="lazy" src={`${assetBase}work/gallery/${file}`} alt={alt} /><figcaption><span>{String(index + 1).padStart(2, '0')}</span>{alt}</figcaption></figure>)}</div></section>
 
         <section className="process-section"><div className="page-width process-layout"><div className="process-intro"><div className="section-kicker light">The Ushe way <span>—</span> 004</div><h2>From impact<br /><span>to immaculate.</span></h2><p>Every job has a rhythm. We keep yours moving while keeping the standard high.</p><button className="button button-outline" onClick={() => scrollToQuote('call')}>Ask us anything <ArrowUpRight size={17} /></button></div><div className="process-steps"><div className="process-step"><span>01</span><div><h3>Assess</h3><p>We look past the obvious damage, explain what needs doing and set a clear path forward.</p></div><Check size={18} /></div><div className="process-step"><span>02</span><div><h3>Restore</h3><p>Our team brings back the structure, surface and details that make the vehicle feel right again.</p></div><Check size={18} /></div><div className="process-step"><span>03</span><div><h3>Refine</h3><p>Colour, texture, panel gaps and finish are checked before we call the job complete.</p></div><Check size={18} /></div><div className="process-step"><span>04</span><div><h3>Return</h3><p>You get a clean handover, a straight answer and the confidence to get back on the road.</p></div><Check size={18} /></div></div></div></section>
 
