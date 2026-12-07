@@ -56,7 +56,7 @@ function App() {
 
   return (
     <div className="site-shell">
-      <div className="topline"><div className="topline-inner"><span><span className="status-dot" /> Precision bodywork. Properly finished.</span><span className="topline-right">Serving drivers who care about the details <ArrowUpRight size={13} /></span></div></div>
+      <div className="topline"><div className="topline-inner"><span className="topline-ticker"><span className="ticker-copy"><span className="status-dot" /> Precision bodywork. Properly finished.</span><span className="ticker-copy"><span className="status-dot" /> Precision bodywork. Properly finished.</span></span><span className="topline-right">Serving drivers who care about the details <ArrowUpRight size={13} /></span></div></div>
 
       <header className="site-header">
         <a className="brand-lockup" href="#top" aria-label="Ushe Panel Beaters home"><img className="header-logo" src={`${assetBase}ushe-logo.png`} alt="Ushe Panel Beaters" /></a>

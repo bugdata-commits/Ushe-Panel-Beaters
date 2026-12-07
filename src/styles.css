@@ -10,11 +10,15 @@ button { cursor: pointer; }
 a { color: inherit; text-decoration: none; }
 .page-width { width: min(1180px, calc(100% - 64px)); margin: 0 auto; }
 .topline { background: #050505; border-bottom: 1px solid rgba(255,255,255,.08); color: #8b8b86; font-size: 10px; letter-spacing: .12em; text-transform: uppercase; }
-.topline-inner { min-height: 31px; width: min(1180px, calc(100% - 64px)); margin: 0 auto; display:flex; align-items:center; justify-content:space-between; }
+.topline-inner { min-height: 31px; width: min(1180px, calc(100% - 64px)); margin: 0 auto; display:flex; align-items:center; justify-content:space-between; overflow:hidden; }
+.topline-ticker { display:flex; flex:0 0 auto; width:290px; overflow:hidden; white-space:nowrap; }
+.ticker-copy { display:inline-flex; align-items:center; flex:0 0 auto; padding-right:54px; animation:precisionTicker 12s linear infinite; }
+@keyframes precisionTicker { from { transform:translateX(0); } to { transform:translateX(-100%); } }
 .topline-right { display:flex; align-items:center; gap: 5px; }
 .status-dot { display:inline-block; width:6px; height:6px; background:var(--gold); border-radius:50%; margin-right:7px; box-shadow:0 0 12px var(--gold); }
 .site-header { position: sticky; top:0; z-index:20; min-height:76px; padding: 0 max(32px, calc((100% - 1180px) / 2)); display:flex; align-items:center; gap:42px; background:rgba(8,8,8,.9); border-bottom:1px solid rgba(255,255,255,.08); backdrop-filter:blur(18px); }
 .brand-lockup { display:flex; align-items:center; gap:10px; min-width:max-content; }
+.header-logo { width:142px; height:54px; object-fit:contain; object-position:left center; display:block; mix-blend-mode:screen; filter:drop-shadow(0 0 10px rgba(239,185,49,.12)); }
 .header-logo { width:142px; height:54px; object-fit:contain; object-position:left center; display:block; mix-blend-mode:screen; filter:drop-shadow(0 0 10px rgba(239,185,49,.12)); }
 .brand-mark { display:grid; place-items:center; width:32px; height:32px; border:1px solid var(--gold); color:var(--gold-light); font-family:var(--display); font-size:21px; font-weight:700; line-height:1; position:relative; }
 .brand-mark::after { content:''; position:absolute; inset:3px; border:1px solid rgba(239,185,49,.35); }
@@ -59,6 +63,12 @@ a { color: inherit; text-decoration: none; }
 .logo-frame { width:min(500px,100%); aspect-ratio:1.37; position:relative; display:grid; place-items:center; background:rgba(0,0,0,.2); border:1px solid rgba(239,185,49,.2); transform:rotate(2deg); box-shadow:0 25px 70px rgba(0,0,0,.5); }
 .logo-frame::before, .logo-frame::after { content:''; position:absolute; inset:12px; border:1px solid rgba(255,255,255,.08); pointer-events:none; }.logo-frame::after { inset:26px; border-color:rgba(239,185,49,.12); }
 .logo-frame img { width:87%; height:auto; display:block; mix-blend-mode:screen; position:relative; z-index:1; filter:drop-shadow(0 0 22px rgba(239,185,49,.17)); }
+.hero-detail { background:linear-gradient(145deg,rgba(239,185,49,.1),rgba(0,0,0,.25) 48%,rgba(221,29,29,.08)); }
+.detail-car { position:absolute; width:74%; height:112px; left:13%; bottom:112px; border:2px solid rgba(239,185,49,.72); border-top-left-radius:90px; border-bottom-right-radius:28px; transform:skewX(-15deg) rotate(-2deg); box-shadow:0 0 35px rgba(239,185,49,.14),inset 0 0 24px rgba(239,185,49,.06); }
+.detail-car::before { content:''; position:absolute; left:27%; top:-67px; width:42%; height:66px; border:2px solid rgba(239,185,49,.62); border-bottom:0; border-radius:70px 42px 0 0; }
+.detail-car span { position:absolute; width:34px; height:34px; bottom:-19px; border:2px solid var(--gold-light); background:#090909; border-radius:50%; box-shadow:0 0 0 7px rgba(239,185,49,.08); }
+.detail-car span:first-child { left:32px; }.detail-car span:last-child { right:36px; }
+.detail-label { position:absolute; left:28px; bottom:28px; color:var(--gold-light); font-size:9px; font-weight:800; letter-spacing:.2em; }
 .hero-detail { background:linear-gradient(145deg,rgba(239,185,49,.1),rgba(0,0,0,.25) 48%,rgba(221,29,29,.08)); }
 .detail-car { position:absolute; width:74%; height:112px; left:13%; bottom:112px; border:2px solid rgba(239,185,49,.72); border-top-left-radius:90px; border-bottom-right-radius:28px; transform:skewX(-15deg) rotate(-2deg); box-shadow:0 0 35px rgba(239,185,49,.14),inset 0 0 24px rgba(239,185,49,.06); }
 .detail-car::before { content:''; position:absolute; left:27%; top:-67px; width:42%; height:66px; border:2px solid rgba(239,185,49,.62); border-bottom:0; border-radius:70px 42px 0 0; }
